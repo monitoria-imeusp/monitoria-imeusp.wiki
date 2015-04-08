@@ -38,7 +38,7 @@ As classes do Model da aplicação estão na pasta "models" deste diretório. L�
 um README explicando maiores detalhes.
 
 Control
--------
+=======
 
 Aqui se especifica o que a aplicação faz quando recebe uma requisição. As
 classes de Controller estão associadas ao seus respectivos modelos, e cada
@@ -47,6 +47,6 @@ método público delas descreve como um tipo específico de requisição é trat
 WIP
 
 View
-----
+====
 
 WIP
