@@ -1,5 +1,7 @@
 Esta página descreve uma série de roteiros e modelos a se seguirem ao usar git neste projeto.
 
+* [Comandos comuns](https://github.com/Kazuo256/monitoria-imeusp/wiki/Usando-git-no-projeto#comandos-comuns)
+
 Comandos comuns
 ===============
 
