@@ -83,3 +83,32 @@ Veja na seção "Usando `git rebase`" para mais detalhes sobre o que pode aconte
 
 Commits
 =======
+
+Os _commits_ do projeto seguem o formato abaixo. A língua usada é a mesma com que o trecho respectivo for descrito (por exemplo, "Título" deve ser escrito em português).
+
+```
+[branch_name] Título
+
+Descrição
+
+Signed off by: Nome Completo do Co-autor <email_coautor@gmail.com>
+```
+
+Quando o autor do _commit_ for o próprio dono da máquina, ele pode usar o comando normal:
+
+```bash
+git commit
+```
+
+Caso contrário, dever-se-á especificar o autor explicitamente:
+
+```bash
+git commit --author="Nome Completo Do Autor <email_autor@gmail.com>"
+```
+
+E a parte do `Signed off by` na mensagem de commit serve para os co-autores do commit deixarem sua assinatura. **Todos** os co-autores devem fazê-lo.
+
+Usando `git rebase`
+===================
+
+WIP
