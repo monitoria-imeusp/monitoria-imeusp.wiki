@@ -1,14 +1,20 @@
 Esta página descreve uma série de roteiros e modelos a se seguirem ao usar git neste projeto.
 
-* [Comandos comuns](https://github.com/Kazuo256/monitoria-imeusp/wiki/Usando-git-no-projeto#comandos-comuns)
+1. [Comandos comuns](https://github.com/Kazuo256/monitoria-imeusp/wiki/Usando-git-no-projeto#comandos-comuns)
+  1. [Começando uma nova estória](https://github.com/Kazuo256/monitoria-imeusp/wiki/Usando-git-no-projeto#come%C3%A7ando-uma-nova-est%C3%B3ria)
+  2. [Continuando uma estória](https://github.com/Kazuo256/monitoria-imeusp/wiki/Usando-git-no-projeto#continuando-uma-est%C3%B3ria)
+  3. [Interrompendo uma estória](https://github.com/Kazuo256/monitoria-imeusp/wiki/Usando-git-no-projeto#interrompendo-uma-est%C3%B3ria)
+  4. [Terminando uma estória](https://github.com/Kazuo256/monitoria-imeusp/wiki/Usando-git-no-projeto#terminando-uma-est%C3%B3ria) 
+2. [Commits](https://github.com/Kazuo256/monitoria-imeusp/wiki/Usando-git-no-projeto#commits)
+3. [Usando `git rebase`](https://github.com/Kazuo256/monitoria-imeusp/wiki/Usando-git-no-projeto#usando-git-rebase)
 
-Comandos comuns
-===============
+1. Comandos comuns
+==================
 
 Idealmente, devemos entender o que cada comando faz para saber quando usá-los e porquê. Mas, para quem não tem experiência ainda, fornecemos algumas "receitas" aqui para facilitar a vida enquanto não a lógica por trás dos comandos não for assimilada.
 
 Começando uma nova estória
--------------------------
+--------------------------
 
 Toda estória fica em uma branch nova!
 
@@ -83,8 +89,8 @@ git push origin :story_branch
 
 Veja na seção "Usando `git rebase`" para mais detalhes sobre o que pode acontecer.
 
-Commits
-=======
+2. Commits
+==========
 
 Os _commits_ do projeto seguem o formato abaixo. A língua usada é a mesma com que o trecho respectivo for descrito (por exemplo, "Título" deve ser escrito em português).
 
@@ -110,7 +116,7 @@ git commit --author="Nome Completo Do Autor <email_autor@gmail.com>"
 
 E a parte do `Signed off by` na mensagem de commit serve para os co-autores do commit deixarem sua assinatura. **Todos** os co-autores devem fazê-lo.
 
-Usando `git rebase`
-===================
+3. Usando `git rebase`
+======================
 
 WIP
