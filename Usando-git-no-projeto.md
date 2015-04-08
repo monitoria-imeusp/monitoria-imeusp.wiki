@@ -16,7 +16,7 @@ Idealmente, devemos entender o que cada comando faz para saber quando usá-los e
 Começando uma nova estória
 --------------------------
 
-Toda estória fica em uma branch nova!
+Toda estória fica em uma _branch_ nova!
 
 ```bash
 # Partindo da dev mais atualizada
