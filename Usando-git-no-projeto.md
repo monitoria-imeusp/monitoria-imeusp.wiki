@@ -99,7 +99,7 @@ Os _commits_ do projeto seguem o formato abaixo. A língua usada é a mesma com 
 
 Descrição
 
-Signed off by: Nome Completo do Co-autor <email_coautor@gmail.com>
+Signed off by: @usuario_git
 ```
 
 Quando o autor do _commit_ for o próprio dono da máquina, ele pode usar o comando normal:
