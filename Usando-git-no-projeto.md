@@ -95,9 +95,9 @@ Veja na seção "Usando `git rebase`" para mais detalhes sobre o que pode aconte
 Os _commits_ do projeto seguem o formato abaixo. A língua usada é a mesma com que o trecho respectivo for descrito (por exemplo, "Título" deve ser escrito em português).
 
 ```
-[branch_name] Título
+Título
 
-Descrição
+Descrição do que o commit altera no projeto
 
 Signed off by: @usuario_git
 ```
